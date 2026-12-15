@@ -10,7 +10,7 @@ Mathieu Sylvestre
 
 location: "liquid loft"
 tags: [gala]
-photos:
+photos: Klemens Kohlweis
 doors: "19:00"
 start: "20:00"
 ---
