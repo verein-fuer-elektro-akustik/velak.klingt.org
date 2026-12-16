@@ -5,10 +5,9 @@ artists: [
 Nadeshda,
 iiiii,
 Muri Anda,
-]
+] 
 location: "aux bar"
 tags: [gala]
-
+---
 doors: "19:00"
 start: "20:00"
----
