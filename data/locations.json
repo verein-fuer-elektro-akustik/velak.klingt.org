@@ -14,6 +14,10 @@
 		"address": "Burggasse 71 1070 Wien",
 		"url": "https://www.ateliertheater.wien/"
 	},
+	"aux bar": {
+		"name": "aux bar",
+		"address": "Argentinierstraße 30B, 1040"
+	},
 	"b5": {
 		"name": "B5",
 		"address": "Herklotzgasse 21, 1150 vienna"
@@ -227,9 +231,4 @@
 		"address": "Nusswaldgasse 14, 1190 Wien",
 		"url": "http://zacherlfabrik.at/"
 	}
-	"aux bar": {
-		"name": "aux bar",
-		"address": "Argentinierstraße 30B, 1040",
-		"url":
-	},
 }
